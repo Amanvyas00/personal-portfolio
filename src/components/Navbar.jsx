@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { close, adityaDubey,profilePic, menu } from "../assets";
+import { close, adityaDubey, profilePic, menu } from "../assets";
 import { navLinks } from "../constants";
 import { scrollToSection } from "../lib/helperFunctions";
 
@@ -10,15 +10,15 @@ const Navbar = () => {
     <nav className="w-full flex justify-between items-center navbar my-5">
       {/* Logo + Name */}
       <a href="/" className="flex items-center gap-2 sm:gap-3">
-  <img
-    src={profilePic}
-    alt="Aman Vyas"
-    className="w-[35px] h-[35px] sm:w-[40px] sm:h-[40px] md:w-[45px] md:h-[45px] rounded-full object-cover border-2 border-white/20"
-  />
-  <h1 className="font-poppins font-semibold text-[20px] sm:text-[24px] md:text-[28px] lg:text-[32px] leading-none">
-    <span className="text-gradient">Aman Vyas</span>
-  </h1>
-</a>
+        <img
+          src={profilePic}
+          alt="Aman Vyas"
+          className="w-[35px] h-[35px] sm:w-[40px] sm:h-[40px] md:w-[45px] md:h-[45px] rounded-full object-cover border-2 border-white/20"
+        />
+        <h1 className="font-poppins font-semibold text-[20px] sm:text-[24px] md:text-[28px] lg:text-[32px] leading-none">
+          <span className="text-gradient">Aman Vyas</span>
+        </h1>
+      </a>
 
       {/* List of links */}
       <ul className="list-none sm:flex hidden justify-end items-center flex-1">
