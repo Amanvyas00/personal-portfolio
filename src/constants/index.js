@@ -444,12 +444,12 @@ export const experiences = [
 export const projects = [
   {
     id: "project-1",
-    title: "Mess-Ice",
+    title: "Human Resourse Management System",
     github: "",
-    link: "https://mess-ice.com/",
-    image: messice,
+    link: "/",
+    image: "/src/assets/hrms.jpg",
     content:
-      "Mess Ice is an application designed to mange football teams and clubs, providing Feature for live match tracking, player records and team releated activites",
+      "Developed a web-based HRMS application using Angular and TypeScript with features for employee management, attendance tracking, and HR workflow automation.",
     stack: [
       {
         id: "icon-1",
@@ -485,11 +485,11 @@ export const projects = [
   },
   {
     id: "project-2",
-    title: "Okadmotto",
+    title: "Payflixo - Fintech Platform",
     github: "",
-    link: "https://www.okadamotto.com/",
-    image: okadamotto,
-    content: "Okdamotto is Ride booking application developed for Ghana, similar to popular service like rapido",
+    link: "https://www.payflixo.com/",
+    image: "/src/assets/pay.jpg",
+    content: "Built a secure, high-performance fintech platform with authentication, payment integration, and seamless REST API connectivity.",
     stack: [
       {
         id: "icon-1",
@@ -521,12 +521,12 @@ export const projects = [
   },
   {
     id: "project-3",
-    title: "Kw-Elections",
+    title: "Bungalow Maker – Real Estate Website",
     github: "",
-    link: "https://kwelections.web.app/login",
-    image: kwelection,
+    link: "/",
+    image: "/src/assets/bunglow.jpg",
     content:
-      "Kw-Election is and Web App Developer for Kuwait Elections to get the information about election status",
+      "Developed a responsive real estate platform with dynamic property listings, reusable components, and an optimized user experience.",
     stack: [
       {
         id: "icon-1",
@@ -552,11 +552,11 @@ export const projects = [
   },
   {
     id: "project-4",
-    title: "Math Center",
+    title: "Credmint - Fintech Platform",
     github: "",
-    link: "https://mathcenter-32154.web.app/dashboard",
-    image: mathcenter,
-    content: "Math-center is Web app Designed for the Admin of Yasa. to MAnage the Yasa",
+    link: "https://www.credmint.ai/",
+    image: "/src/assets/cred.jpg",
+    content: "Developed a responsive React application with reusable components, optimized performance, and a seamless user experience.",
     stack: [
       {
         id: "icon-1",
