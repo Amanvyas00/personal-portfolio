@@ -18,6 +18,10 @@ import {
   kwelection,
   mathcenter,
   softpeer,
+  hrms,
+  pay,
+  cred,
+  bunglow,
 } from "../assets";
 
 import {
@@ -447,7 +451,7 @@ export const projects = [
     title: "Human Resourse Management System",
     github: "",
     link: "/",
-    image: "/src/assets/hrms.jpg",
+    image: hrms,
     content:
       "Developed a web-based HRMS application using Angular and TypeScript with features for employee management, attendance tracking, and HR workflow automation.",
     stack: [
@@ -488,7 +492,7 @@ export const projects = [
     title: "Payflixo - Fintech Platform",
     github: "",
     link: "https://www.payflixo.com/",
-    image: "/src/assets/pay.jpg",
+    image: pay,
     content: "Built a secure, high-performance fintech platform with authentication, payment integration, and seamless REST API connectivity.",
     stack: [
       {
@@ -524,7 +528,7 @@ export const projects = [
     title: "Bungalow Maker – Real Estate Website",
     github: "",
     link: "/",
-    image: "/src/assets/bunglow.jpg",
+    image: bunglow,
     content:
       "Developed a responsive real estate platform with dynamic property listings, reusable components, and an optimized user experience.",
     stack: [
@@ -555,7 +559,7 @@ export const projects = [
     title: "Credmint - Fintech Platform",
     github: "",
     link: "https://www.credmint.ai/",
-    image: "/src/assets/cred.jpg",
+    image: cred,
     content: "Developed a responsive React application with reusable components, optimized performance, and a seamless user experience.",
     stack: [
       {

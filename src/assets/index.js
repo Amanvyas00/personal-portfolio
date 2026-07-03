@@ -52,8 +52,16 @@ import okadamotto from "./okadamotto.png";
 import kwelection from "./kwelection.png";
 import mathcenter from "./mathcenter.png";
 import softpeer from "./soft.jpg"
+import hrms from "./hrms.jpg"
+import pay from "./pay.jpg"
+import cred from "./cred.jpg"
+import bunglow from "./bunglow.jpg"
 
 export {
+  hrms,
+  pay,
+  cred,
+  bunglow,
   quotes,
   robot,
   send,
